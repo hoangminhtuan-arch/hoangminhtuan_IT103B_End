@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="main_header">
+            <div class="left">
+                <p>📒 Tài Chính Cá Nhân K24_Rikkei</p>
+            </div>
+            <div class="right">
+                <p>Tai khoan</p>
+                <div class="menu">
+                    <span>Thong tin</span>
+                    <span id="btnLogout" class="logout">Dang xuat</span>
+                </div>
+                <img src="../assets/images/SVG.png" alt="">
+            </div>
+        </div>
+    </header>
+<div class="body">
+        <div class="half">
+            <div style="font-size: 24px;">🎯 Kiểm soát chi tiêu thông minh</div>
+            <p style="font-size: 13.3px;">Theo dõi ngân sách và thu chi hằng tháng dễ dàng</p>
+        </div>
+        <div class="h2O">
+            <h2>📊 Quản Lý Tài Chính Cá Nhân</h2>
+        </div>
+        <div class="month">
+            <p>📅 Chọn tháng:</p>
+            <input class="month_1" type="month">
+        </div>
+        <div class="nganSach">
+            <p>💰 Ngân sách tháng:</p>
+            <input class="month_1" type="number" placeholder="VD : 5000000">
+            <button class="save"  type="button">Lưu</button>
+        </div>
+        <div class="money">
+            <p>Số tiền còn lại</p>
+            <h2 id="remainingMoney">0 VND</h2>
+        </div>
+        <div class="manage">
+            <div>
+                💼 Quản lý danh mục (theo tháng)
+            </div>
+            <div class="button_manage">
+                <input class="manage_list" type="text" placeholder="Ten danh muc" step="1000">
+                <input class="manage_list" type="number" placeholder="Gioi han (VND)">
+                <button class="add" type="button">Them danh muc</button>
+                <button class="cancel" type="button" style="display:none;">Hủy</button>
+            </div>
+        <div class="listData">
+          <div class="data">
+            <p>tiền phòng - Giới hạn: 2,000,000 VND</p>
+            <div>
+              <button>Sửa</button>
+              <button>Xóa</button>
+            </div>
+          </div>
+          <div class="data">
+            <p>tiền ăn - Giới hạn: 1,000,000 VND</p>
+            <div>
+              <button>Sửa</button>
+              <button>Xóa</button>
+            </div>
+          </div>
+          <div class="data">
+            <p>tiền xăng xe - Giới hạn: 500,000 VND</p>
+            <div>
+              <button>Sửa</button>
+              <button>Xóa</button>
+            </div>
+          </div>
+          <div class="data">
+            <p>tiền mua sắm - Giới hạn: 1,000,000 VND</p>
+            <div>
+              <button>Sửa</button>
+              <button>Xóa</button>
+            </div>
+          </div>
+        </div>
+            </div>
+            <div class="moneySpent">
+            <input style="color: black;" id="inpAmount" class="money_button" type="number" placeholder="Số tiền">
+
+<select style="color: black;" id="inpCategory" class="money_button">
+    <option value="">Chọn danh mục</option>
+</select>
+
+<input style="color: black;" id="inpNote" class="money_button" type="text" placeholder="Ghi chú">
+
+<button id="btnAddSpending" style="background-color: #6366F1;" class="money_button" type="button">
+    Thêm
+</button>
+        </div>
+        <div class="transaction">
+            <p class="history">
+                🧾 Lịch sử giao dịch
+            </p>
+            <div class="transaction_button">
+                <input class="last_button" type="text" placeholder="tìm nội dung">
+                <button class="search_button" type="submit"><img src="../assets/icon/SVG.png" alt=""></button>
+                <select class="last_button" id="sortSelect">
+                    <option value="">Sắp xếp theo giá</option>
+                    <option value="asc">Tăng dần</option>
+                    <option value="desc">Giảm dần</option>
+                </select>
+            </div>
+        <ul class="transaction-list">
+          <!-- <li>
+            tiền phòng - đóng tiền phòng tháng 3: 2,000,000 VND
+            <span class="delete">Xoá</span>
+          </li>
+          <li>
+            tiền xăng xe - đổ xăng 21/3: 100,000 VND
+            <span class="delete">Xoá</span>
+          </li>
+          <li>
+            tiền ăn - trà sữa: 30,000 VND
+            <span class="delete">Xoá</span>
+          </li>
+          <li>
+            tiền ăn - bánh mì: 30,000 VND
+            <span class="delete">Xoá</span>
+          </li>
+          <li>
+            tiền ăn - tiền nhậu: 1,000,000 VND
+            <span class="delete">Xoá</span>
+          </li> -->
+        </ul>
+        <div style="bottom: 0%;height: 100%;" class="pagination">
+            <button class="page-btn">Previous</button>
+            <button class="page-number">1</button>
+            <button class="page-number active">2</button>
+            <button class="page-number">3</button>
+            <button class="page-btn">Next</button>
+        </div>
+    </div>
+    <div class="category">
+        <p>️Danh mục "tiền ăn " đã vượt giới hạn: 1,060,000 / 1,000,000 VND</p>
+    </div>
+    <div class="card">
+    <div class="card-header">
+        <span class="icon">📊</span>
+        <span>Thống kê chi tiêu các tháng</span>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Tháng</th>
+                <th>Chi tiêu</th>
+                <th>Ngân sách</th>
+                <th>Trạng thái</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2025-03</td>
+                <td>2,150,000 VND</td>
+                <td>5,000,000</td>
+                <td class="success">✅ Đạt</td>
+            </tr>
+            <tr>
+                <td>2025-04</td>
+                <td>3,100,000 VND</td>
+                <td>3,000,000</td>
+                <td class="danger">Vượt</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</div>
+        
+
+<footer>
+    <p style="font-size: 14px;">© 2025 Quản Lý Tài Chính Cá Nhân. by Quốc Hai!</p>
+</footer>
+<script src="../js/index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

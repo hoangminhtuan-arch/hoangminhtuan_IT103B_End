@@ -1,0 +1,63 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: rgb(236, 236, 236);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.sign_2{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 448px;
+    height: 284px;
+    padding: 20px;
+    gap: 13px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+
+}
+.nut_2{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 16px;
+    border-radius: 4px;     
+
+}
+.sign_up{
+    padding: 10px 20px ;
+    border: 1px solid rgba(0, 0, 0, 0.1); 
+    outline: none;
+    border-radius: 4px;
+}
+.conform{
+    display: flex;
+    flex-direction: row;
+}
+a{
+    text-decoration: none;
+}
+.dangNhap{
+        height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.1); 
+    border-radius: 4px;
+    background-color: #4F46E5;
+    color: white;
+}
+.eye{
+    position: absolute;
+    width: 25px;
+    height: 20px;
+    right: 570px;
+    top: 346px;
+}

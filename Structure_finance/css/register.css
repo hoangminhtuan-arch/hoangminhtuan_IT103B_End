@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: rgb(236, 236, 236);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+#sign{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 448px;
+    height: 342px;
+    padding: 20px;
+    gap: 13px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+
+}
+.nut{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 68%;
+    gap: 16px;
+    border-radius: 4px;
+}
+.sign_up{
+    padding: 10px 20px ;
+    border: 1px solid rgba(0, 0, 0, 0.1); 
+    outline: none;
+    border-radius: 4px;
+}
+.dangKy{
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.1); 
+    border-radius: 4px;
+    background-color: #16A34A;
+    color: white;
+}
+.confirm{
+    display: flex;
+    flex-direction: row;
+}
+a{
+    text-decoration: none;
+}
